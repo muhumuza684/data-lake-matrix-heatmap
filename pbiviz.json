@@ -1,26 +1,28 @@
 {
-  "visual": {
-    "name": "HITMAP",
-    "displayName": "HITMAP",
-    "guid": "hitmap_b7c1b23a02b5457ab39e46742633fd3d",
-    "visualClassName": "DataLakeTables",
-    "version": "1.0.0.1",
-    "description": "HITMAP \u2014 accessible matrix heat maps for dense categorical and numeric analysis.",
-    "supportUrl": "https://www.skibaanalytics.com/support",
-    "gitHubUrl": "https://github.com/muhumuza684/KIBA-powerbi-visuals"
-  },
-  "apiVersion": "5.3.0",
-  "author": {
-    "name": "Data Lake Visual Family",
-    "email": "hello@datalakevisuals.example"
-  },
-  "assets": {
-    "icon": "assets/icon.png"
-  },
-  "externalJS": [],
-  "style": "style/visual.less",
-  "capabilities": "capabilities.json",
-  "stringResources": [
-    "stringResources/en-US/resources.resjson"
-  ]
+    "visual":  {
+                   "name":  "HITMAP",
+                   "displayName":  "Data Lake Matrix Heatmap",
+                   "guid":  "hitmap_b7c1b23a02b5457ab39e46742633fd3d",
+                   "visualClassName":  "DataLakeTables",
+                   "version":  "1.0.0.1",
+                   "description":  "Matrix heat map with rescaled color encoding, thresholds, legends, drill and selection behavior, and accessible palettes.",
+                   "supportUrl":  "https://www.skibaanalytics.com/support",
+                   "gitHubUrl":  "https://github.com/muhumuza684/KIBA-powerbi-visuals"
+               },
+    "apiVersion":  "5.3.0",
+    "author":  {
+                   "name":  "Data Lake Visual Family",
+                   "email":  "hello@datalakevisuals.example"
+               },
+    "assets":  {
+                   "icon":  "assets/icon.png"
+               },
+    "externalJS":  [
+
+                   ],
+    "style":  "style/visual.less",
+    "capabilities":  "capabilities.json",
+    "stringResources":  [
+                            "stringResources/en-US/resources.resjson"
+                        ]
 }
