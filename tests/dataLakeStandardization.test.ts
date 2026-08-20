@@ -9,7 +9,7 @@ describe("HITMAP standardization", () => {
 
     test("uses the HITMAP identity", () => {
         expect(String(pbiviz.visual.name)).toBe("HITMAP");
-        expect(String(pbiviz.visual.displayName)).toBe("HITMAP");
+        expect(String(pbiviz.visual.displayName)).toBe("Data Lake Matrix Heatmap");
         expect(renderer).toContain("HITMAP");
     });
 
